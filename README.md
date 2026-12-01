@@ -12,10 +12,10 @@ It is currently being developed as a **native-publishable app with a web version
 
 > Transit Alert is unofficial and is not affiliated with, endorsed by, or operated by Transport Victoria, PTV, Metro Trains Melbourne, V/Line, Yarra Trams, bus operators, or any other transport authority.
 
-## Live release 1.103.369
+## Live release 1.103.370
 
 - Search for bus and tram stops and choose a boarding bay or direction.
-- Open trips from Saved stops without covering the map.
+- Open trips from Saved Stops without covering the map. Saved bus departures show GPS status when available, and screen readers announce timing and platform details.
 - Follow individual train carriages through turns and see possible or confirmed next Metro trips.
 - Look for two-section markers on known articulated buses, and one shared Route 64 berth at East Brighton.
 
