@@ -12,8 +12,9 @@ It is currently being developed as a **native-publishable app with a web version
 
 > Transit Alert is unofficial and is not affiliated with, endorsed by, or operated by Transport Victoria, PTV, Metro Trains Melbourne, V/Line, Yarra Trams, bus operators, or any other transport authority.
 
-## Live release 1.103.387
+## Live release 1.103.388
 
+- Bus bays on the separate Departure Boards page link to the matching bay’s departures on the map.
 - Tap a bus bay row anywhere to open its departures. The routes and destinations are visible in the list, with filters on the bay board.
 - Map search checks that the requested bay matches the pole. Selected vehicles stay visible through map filters, and train stopping patterns keep repeated calls. The TV board opens directly to departures.
 - The TV board has clearer station controls and alternating rows to make platforms and departure times easier to scan.
