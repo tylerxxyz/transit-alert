@@ -12,8 +12,10 @@ It is currently being developed as a **native-publishable app with a web version
 
 > Transit Alert is unofficial and is not affiliated with, endorsed by, or operated by Transport Victoria, PTV, Metro Trains Melbourne, V/Line, Yarra Trams, bus operators, or any other transport authority.
 
-## Live release 1.103.377
+## Live release 1.103.380
 
+- Replacement bus notices name the affected section and direction when confirmed. Links to a specific disruption open it even when other filters are active.
+- Saved Stops keeps your boarding point, direction and routes. Clear the route filter on the full board, or open a saved bus or tram departure for its boarding details and map tracking.
 - Find bus and tram stops in the journey planner. Replacement bus pins use stations named in the active notice, and older PTV links open the corresponding Transport Victoria article.
 - Follow buses beyond the visible map and switch from estimates to GPS when available. Bus bay search ranks the interchange above similarly named roadside stops, and train details label scheduled platforms.
 - The live map refreshes when you return from a bus trip. If a bus stops reporting, its details identify the last known position.
