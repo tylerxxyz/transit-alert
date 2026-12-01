@@ -12,8 +12,9 @@ It is currently being developed as a **native-publishable app with a web version
 
 > Transit Alert is unofficial and is not affiliated with, endorsed by, or operated by Transport Victoria, PTV, Metro Trains Melbourne, V/Line, Yarra Trams, bus operators, or any other transport authority.
 
-## Live release 1.103.384
+## Live release 1.103.385
 
+- The TV board has clearer station controls and alternating rows to make platforms and departure times easier to scan.
 - Saved Stops and the TV board say when they are offline and identify the last available times. Service details label each platform source.
 - Saved Stops can show a confirmed disruption even when no departures are due, and empty stop boards can still be saved.
 - Saved departures warn when the boarding side is unconfirmed. Back or a different stop cancels the previous tracking lookup, and chosen-time departures stay on their timetable board.
