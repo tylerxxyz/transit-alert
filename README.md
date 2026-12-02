@@ -12,8 +12,9 @@ It is currently being developed as a **native-publishable app with a web version
 
 > Transit Alert is unofficial and is not affiliated with, endorsed by, or operated by Transport Victoria, PTV, Metro Trains Melbourne, V/Line, Yarra Trams, bus operators, or any other transport authority.
 
-## Live release 1.103.391
+## Live release 1.103.393
 
+- Sydney shows coloured train, Metro and light rail routes. Premium supports three active app or browser sign-ins. See the [privacy policy](https://transit-alert.com/privacy-policy).
 - Sydney train markers have a clearer cab shape, and the service panel puts the next station and available platform up front.
 - Bus bay links show when departures are opening, when the bay is unlisted and when to retry.
 - Bus bays on the separate Departure Boards page link to the matching bay’s departures on the map.
